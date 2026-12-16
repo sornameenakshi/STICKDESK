@@ -1,0 +1,6 @@
+{
+  "name": "STITCHMATE – Smart Tailoring Management",
+  "description": "Simple Stitching. Smarter Management. A beginner-friendly digital management app for tailoring shops with smart voice and photo measurement entry, order tracking, customer QR profiles, reminders, and bilingual English & Tamil support.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FCF9F5;
+    --surface-white: #FFFFFF;
+    --surface-lavender: #F4EEFF;
+    --surface-lavender-deep: #EAE0FF;
+    --surface-blush: #FCEBF1;
+    --surface-blush-deep: #F9DCE7;
+    --accent-purple: #6D3FD6;
+    --accent-purple-hover: #5B32B8;
+    --ink-primary: #221836;
+    --ink-secondary: #584B70;
+    --border-hairline: #E8DFF3;
+  }
+
+  html {
+    font-family: "DM Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Safe area padding for mobile thumb navigation */
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.5rem);
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9CCE8;
+  border-radius: 9999px;
+}
